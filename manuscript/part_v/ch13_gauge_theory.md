@@ -189,7 +189,7 @@ L & \xleftrightarrow{s} & N
 
 *Figure 13.1. The Hohfeldian square of Definition 13.7 with the two operations the chapter posits. The correlative exchange s runs along the horizontal edges (Duty with Claim, Liberty with No-Claim) and the negation n along the vertical ones (Duty with Liberty, Claim with No-Claim); their product sn joins the diagonals. The table is the multiplication of the four elements, computed from the definition: every element is its own inverse and the order of two operations does not matter. This is the Klein four-group, with no quarter-turn, and the semantic gates of Section 13.4 are triggers for n.*
 
-### 13.3.2 The Dihedral Group $D_4$ (Withdrawn) (Withdrawn)
+### 13.3.2 The Dihedral Group $D_4$ (Withdrawn)
 
 **Definition 13.8** ($D_4$). [Withdrawn pending restatement under $V_4$, 2026-11-26: the quarter-turn $r$ below is not a demonstrated normative operation, and $D_4$ is kept here only as the group that earlier drafts used.] *The dihedral group $D_4$ is the symmetry group of the square, presented as*
 
